@@ -8,7 +8,7 @@
 
 `*, -, /, %` identisch
 
-Also Wert/Variable Verbinder Wert/Variable, Verschachtelung möglich
+Also Wert/Variable Verbinder Wert/Variable, Verschachtelung möglich, bzw. auch ein Ausdruck wie eine Funktion
 
 # Elementare Vergleiche
 
@@ -31,7 +31,7 @@ Aussagenlogische Formeln, und, oder, nicht, implikation
 Variablenname muss vorne in Zeile stehen, danach `=`.
 Variablen müssen dekalriert werden!
 
-## Deklaration
+## Deklaration und Initialisierung
 
     var a = 0   // ungetypte Variable
     int b = 2   // fest als int getypt
@@ -42,6 +42,7 @@ Variablen müssen dekalriert werden!
     str g = "Hier"
 
 Intern wird `=` zu `:=`, man kann auch direkt `:=` nutzen.
+Initialisierung kann auch entfallen, dann einfach `var a;`.
 
 ### Funktionen sind auch Variablen, zwei Wege der Deklaration:
 
@@ -49,6 +50,45 @@ Intern wird `=` zu `:=`, man kann auch direkt `:=` nutzen.
     fun h( int attr1, attr2, boo attr3 = false ){ return }
 
 Attribute können Typen haben, mittels `=` kann ein Vorgabewert gesetzt werden, quasi als Ersatz für Überladung.
-
+Rückgaben werden mit `return` angegeben, ohne `return` ist die Funktion `void`, andernfalls gibt die Variable hinter Return den Typen an.
 
 ## Zuweisung
+
+> ToDo
+
+# Ganzes Programm
+
+    fun selectionSort( int A[] ){
+        int n = length( A )
+        int links = 1
+        int tmp;
+        do{
+            int min = links
+            for( i = links + 1; i <= n; i++ ){
+                if( A[i] < A[min] ){
+                    min = i
+                }
+            }
+            tmp = A[min]
+            A[min] = A[links]
+            A[links] = tmp
+            links++
+        } while( links < n )
+    }
+
+In der Kurzform:
+
+    fun selectionSort( int A[] )
+        int n = length( A )
+        int links = 1
+        int tmp;
+        do
+            int min = links
+            for( i = links + 1; i <= n; i++ )
+                if( A[i] < A[min] )
+                    min = i
+            tmp = A[min]
+            A[min] = A[links]
+            A[links] = tmp
+            links++
+        while( links < n )
