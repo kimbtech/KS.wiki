@@ -2,8 +2,8 @@
 
 ## Über die Sprache
 
-- Syntaxdefinition
-- Syntaxbeispiele
+- [[Syntaxdefinition]]
+- [[Syntaxbeispiele]]
 
 ## Interpreter
 
