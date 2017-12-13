@@ -31,7 +31,7 @@ Aussagenlogische Formeln, und, oder, nicht, implikation
 Variablenname muss vorne in Zeile stehen, danach `=`.
 Variablen müssen dekalriert werden!
 
-### Deklaration
+## Deklaration
 
     var a = 0   // ungetypte Variable
     int b = 2   // fest als int getypt
@@ -40,8 +40,15 @@ Variablen müssen dekalriert werden!
     int e[] = [ 1, 2, 3 ];  // bel. ändrbare Länge, Index beginnend ab 0, int gibt typen innen vor
     obj f[] = { attr1 = 2, attr2 = 5 } // bel. innere Typen, attr. Name String
     str g = "Hier"
-    fun h = function( attr, attr ){  return } 
-
-
 
 Intern wird `=` zu `:=`, man kann auch direkt `:=` nutzen.
+
+### Funktionen sind auch Variablen, zwei Wege der Deklaration:
+
+    fun h = function( int attr1, attr2, boo attr3 = false  ){ return } 
+    fun h( int attr1, attr2, boo attr3 = false ){ return }
+
+Attribute können Typen haben, mittels `=` kann ein Vorgabewert gesetzt werden, quasi als Ersatz für Überladung.
+
+
+## Zuweisung
