@@ -1,1 +1,1 @@
-&rarr; [[Home]]
+&larr; [[Home]]
