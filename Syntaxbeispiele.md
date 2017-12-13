@@ -1,2 +1,47 @@
-# Syntaxbeispiele
+# Elementare Operationen
 
+    a + 0
+    a + b
+    1 + 9
+    1 +    9
+    1+9
+
+`*, -, /, %` identisch
+
+Also Wert/Variable Verbinder Wert/Variable, Verschachtelung möglich
+
+# Elementare Vergleiche
+
+    a = 0, a <= 0, a != a
+    a < b, a > ( 1 + 0 )
+
+Es wird immer das vergleichende `=` angewendet, außer es ist das erste Zeichen einer Zeile hinter dem Variablennamen und vor dem Namen steht nichts in der Zeile (ausgenommen TAB).
+Keine bitweisen Operatoren!
+
+# Boolsche Operationen
+
+    a | b, a |   b
+    ( a&b ) => !c
+
+Aussagenlogische Formeln, und, oder, nicht, implikation
+(Klammerung und Bindung nach mathem. Definition; Implikation `a => b` wird intern zu `!a | b`)
+
+# Zuweisung, Deklaration
+
+Variablenname muss vorne in Zeile stehen, danach `=`.
+Variablen müssen dekalriert werden!
+
+### Deklaration
+
+    var a = 0   // ungetypte Variable
+    int b = 2   // fest als int getypt
+    flo c =  1/7 
+    boo d = true
+    int e[] = [ 1, 2, 3 ];  // bel. ändrbare Länge, Index beginnend ab 0, int gibt typen innen vor
+    obj f[] = { attr1 = 2, attr2 = 5 } // bel. innere Typen, attr. Name String
+    str g = "Hier"
+    fun h = function( attr, attr ){  return } 
+
+
+
+Intern wird `=` zu `:=`, man kann auch direkt `:=` nutzen.
