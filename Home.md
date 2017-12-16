@@ -12,7 +12,6 @@
         - Whitespaces anpassen
         - Tabs zu Blöcken
         - Zeilenenden mit ; versehen
-        - Implikationen umformen
         - include Dateien einfügen
     - Lexing
         - Ziel: ein String ohne Zeilenumbrüche
@@ -27,6 +26,7 @@
             - do While: Inhalt einmal davor kopieren
             - for: Init davor, Bedingung lassen, Inkrement an Ende des Rumpfes 
         - Implikationen umformen 
+        - Funktionen definitionen einheitlich, Schreibweise fun name = function() {}
         - Zuweisungen erkennen und zu :=
     - evalusierbares JSON erstellen
 3. Evaluation
@@ -37,6 +37,7 @@
     - Programmcounter definieren (zeigt aktuelle Stelle in KS JSON)
     - Stack für Funktionsaufrufe (Speicherinhalte werden über JSON Speicher realisiert)
     - Rückgabewert Speicher
+    - [[Evaluator Events]] (Informationen über den Prozess erhalten und ⏯⏹)
 
 >
 > Bei allen Schritten muss eine Möglichkeit existieren die gerade betrachtete Stelle im Programm zu finden.
@@ -48,3 +49,5 @@
 - [[Evaluator Umgebungsvariablen]]
 
 ## Weboberfläche
+
+Output Konsole, Debug Mode, Fehlermeldungen, Bibliotheken Dropdown
