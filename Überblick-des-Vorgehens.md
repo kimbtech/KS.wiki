@@ -13,7 +13,7 @@
         - jede Anweisung mit ; beendet
     - [[Codierung des Lexers]]
 2. Parsing
-    - String des Lexers mittels Grammatik prüfen
+    - String des Lexers mittels [[KS Grammatik]] prüfen
     - Array mit einem Element für jede Zeile/ Anweisung
         - Blockende einzelnes }, Anfang TYP{
     - Semantische Anpassungen
@@ -23,22 +23,18 @@
         - Implikationen umformen 
         - Funktionen definitionen einheitlich, Schreibweise fun name = function() {}
         - Zuweisungen erkennen und zu :=
-    - evalusierbares JSON erstellen
+    - evalusierbares [[KS JSON]] erstellen
 3. Evaluation
     - Initialisierung
         - Erzeugen eines Speichers [[RAM JSON]]
-            - Bsp: { inner : { name : [ type, val ], ... }, outer : { inner : ... , outer : ... } }
-            - Scope des aktuellen Blockes und des darüberliegenden, Variablen aus dem darüberliegenden Block
-              sind somit im inneren Ereichbar.
-        - Programmcounter definieren (zeigt aktuelle Stelle in [[KS JSON]])
-        - [[Stack & Return JSON]] für Positionen der Funktionsaufrufe und Rückgabewerte
-          (Speicherinhalte der Blöcke werden über [RAM JSON]] Speicher realisiert)
+        - [[Stack & Return JSON]] für Positionen der Funktionsaufrufe und Rückgabewerte sowie Programmcounter
+          auf [[KS JSON]] (Speicherinhalte der Blöcke werden über [RAM JSON]] Speicher realisiert)
     - [[Evaluator Events]] (Informationen über den Prozess erhalten und ⏯⏹)
     - Bereitstellen der [[Evaluator Umgebungsvariablen]]
     - Evaluierung des Programms in [[KS JSON]]
 
 
 >
-> Bei allen Schritten muss eine Möglichkeit existieren die gerade betrachtete Stelle im Programm zu finden.
-> Sonst keine vernünftigen Fehler möglich.
+> Bei allen Schritten existert eine Möglichkeit die gerade betrachtete Stelle im Ausgangs-Programm zu finden.
+> Sonst keine vernünftigen Fehler möglich. [[Interpeter ErrorHandling]]
 >
