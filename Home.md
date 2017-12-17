@@ -6,7 +6,7 @@
 - [[Syntaxbeispiele]]
 
 ## Interpreter
-[[Überblick des Vorgehens]]
+- [[Überblick des Vorgehens]]
 
 ### Genauere Infos zum Interpreter
 - [[Codierung des Lexers]]
